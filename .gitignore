@@ -1,0 +1,98 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Xcode
+build/
+DerivedData/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+*.xccheckout
+*.moved-aside
+*.xccrashpoint
+*.xcuserstate
+*.xcscmblueprint
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Packages/
+!Packages/
+!Packages/Package.swift
+!Packages/Shared/
+!Packages/Shared/Sources/
+!Packages/Shared/Sources/Shared/
+!Packages/Shared/Sources/Shared/**
+!Packages/Shared/Tests/
+!Packages/Shared/Tests/SharedTests/
+!Packages/Shared/Tests/SharedTests/**
+!Packages/Versioning/
+!Packages/Versioning/Sources/
+!Packages/Versioning/Sources/Versioning/
+!Packages/Versioning/Sources/Versioning/**
+!Packages/Versioning/Tests/
+!Packages/Versioning/Tests/VersioningTests/
+!Packages/Versioning/Tests/VersioningTests/**
+!Packages/Materialization/
+!Packages/Materialization/Sources/
+!Packages/Materialization/Sources/Materialization/
+!Packages/Materialization/Sources/Materialization/**
+!Packages/Materialization/Tests/
+!Packages/Materialization/Tests/MaterializationTests/
+!Packages/Materialization/Tests/MaterializationTests/**
+!Packages/Persistence/
+!Packages/Persistence/Sources/
+!Packages/Persistence/Sources/Persistence/
+!Packages/Persistence/Sources/Persistence/**
+!Packages/Persistence/Tests/
+!Packages/Persistence/Tests/PersistenceTests/
+!Packages/Persistence/Tests/PersistenceTests/**
+!Packages/SQLGeneration/
+!Packages/SQLGeneration/Sources/
+!Packages/SQLGeneration/Sources/SQLGeneration/
+!Packages/SQLGeneration/Sources/SQLGeneration/**
+!Packages/SQLGeneration/Tests/
+!Packages/SQLGeneration/Tests/SQLGenerationTests/
+!Packages/SQLGeneration/Tests/SQLGenerationTests/**
+!Packages/UI/
+!Packages/UI/Sources/
+!Packages/UI/Sources/UI/
+!Packages/UI/Sources/UI/**
+!Packages/UI/Tests/
+!Packages/UI/Tests/UITests/
+!Packages/UI/Tests/UITests/**
+
+# CocoaPods
+Pods/
+
+# Carthage
+Carthage/Build/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+fastlane/readme.md
+
+# Archives
+*.xcarchive
+
+# Playgrounds
+timeline.xctimeline
+playground.xcworkspace
+
+# IDEs
+.idea/
+.vscode/
+
+# Logs
+*.log
